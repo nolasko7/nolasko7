@@ -1,10 +1,11 @@
 <h1 align="center">Hi, I'm Valentin 👋</h1>
 
-<h3 align="center">Software Developer | Web · Mobile · AI Automation | Cybersecurity</h3>
+<h3 align="center">Aspiring SOC Level 1 Analyst | Software Developer (Web · Mobile · AI Automation)</h3>
 
 <p align="center">
-  Building production-ready SaaS products with AI automation, from frontend to infrastructure.<br>
-  Based in Villa Mercedes, Argentina 🇦🇷 — open to remote / international teams.
+  Transitioning into <b>Security Operations</b>, backed by real full-stack development experience — from frontend to infrastructure.<br>
+  Hands-on with <b>SOAR platforms</b> and pentesting tools (Nmap, Burp Suite, Metasploit).<br>
+  Based in Villa Mercedes, Argentina 🇦🇷 — open to remote / international SOC teams.
 </p>
 
 <p align="center">
@@ -19,11 +20,12 @@
 
 Software Developer with real, production-grade products behind me — not just tutorials. I specialize in taking an idea from UI to deployed infrastructure on my own: frontend, backend, mobile, cloud, and CI/CD. Currently pursuing a Systems Engineering degree, and expanding into cybersecurity, since I believe the best developers understand not just how to build software, but how to operate, protect, and scale it.
 
-- 🔭 Currently building **Citax**, an AI-powered appointment management SaaS in production.
+- 🎯 Actively pursuing a **SOC Level 1 Analyst** role — that's my main goal right now.
 - 🛡️ Google Cybersecurity Professional Certificate (v.2) — Google & Coursera.
-- 🧠 Actively training for a **SOC Level 1 Analyst** role, deepening blue-team skills through **TryHackMe** (SIEM, threat detection, incident response).
+- 🧠 Deepening blue-team skills through **TryHackMe** (SIEM, threat detection, incident response, SOAR workflows) and hands-on practice with pentesting tools.
+- 🔭 Backing that up with real software engineering experience: currently building **Citax**, an AI-powered appointment management SaaS in production.
 - 🌱 Currently deepening my knowledge in **DevOps** and **ML Engineering**.
-- 💬 Ask me about full-stack development, WhatsApp/LLM automation, or Flutter mobile apps.
+- 💬 Ask me about SOC analysis, SIEM/SOAR tooling, full-stack development, or WhatsApp/LLM automation.
 - 📫 Reach me at **valentin.nolasco123123@gmail.com**
 
 ---
@@ -74,7 +76,9 @@ Software Developer with real, production-grade products behind me — not just t
 **Cybersecurity**
 <p>
 <img src="https://img.shields.io/badge/SIEM-1F3864?style=flat-square&logo=splunk&logoColor=white">
+<img src="https://img.shields.io/badge/SOAR-1F3864?style=flat-square&logo=splunk&logoColor=white">
 <img src="https://img.shields.io/badge/Incident_Response-B22222?style=flat-square&logo=hackthebox&logoColor=white">
+<img src="https://img.shields.io/badge/Pentesting_(Nmap%2C_Burp_Suite%2C_Metasploit)-2E2E2E?style=flat-square&logo=kalilinux&logoColor=white">
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
@@ -116,7 +120,7 @@ Platform digitalizing court bookings and payments for real sports complexes, wit
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TU-USUARIO" height="165">
+  <img src="https://streak-stats.demolab.com/?user=TU-USUARIO" height="165">
 </p>
 
 ---
