@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Valentin 👋</h1>
 
-<h3 align="center">Aspiring SOC Level 1 Analyst | Software Developer (Web · Mobile · AI Automation)</h3>
+<h3 align="center">SOC Level 1 Analyst | Software Developer (Web · Mobile · AI Automation)</h3>
 
 <p align="center">
   Transitioning into <b>Security Operations</b>, backed by real full-stack development experience — from frontend to infrastructure.<br>
@@ -113,11 +113,7 @@ Platform digitalizing court bookings and payments for real sports complexes, wit
 ---
 
 ### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&theme=default&hide_title=false" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO&layout=compact" height="165">
-</p>
+[![GitHub Streak](https://streak-stats.demolab.com?user=nolasko7&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=TU-USUARIO" height="165">
