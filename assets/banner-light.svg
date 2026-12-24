@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" fill="none">
+  <defs>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ecefe6" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-light" cx="82%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#15803d" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#15803d" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-banner-light">
+      <rect width="960" height="236" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-banner-light)">
+    <rect width="960" height="236" fill="#fafaf7"/>
+    <rect width="960" height="236" fill="url(#grid-light)"/>
+    <rect width="960" height="236" fill="url(#glow-light)"/>
+    <!-- Top terminal bar -->
+    <rect width="960" height="36" fill="#f2f4ee"/>
+    <line x1="0" y1="36" x2="960" y2="36" stroke="#dfe4d8" stroke-width="1"/>
+    <circle cx="22" cy="18" r="5" fill="#ef4444" opacity="0.85"/>
+    <circle cx="38" cy="18" r="5" fill="#f59e0b" opacity="0.85"/>
+    <circle cx="54" cy="18" r="5" fill="#22c55e" opacity="0.85"/>
+    <text x="76" y="22" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" fill="#787870">valentin@nolasko7:~/production — zsh</text>
+    <text x="936" y="22" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" fill="#15803d">[OK] SYSTEM ACTIVE</text>
+
+    <!-- Main content -->
+    <text x="40" y="76" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="1.6" fill="#15803d">// SYSTEMS ANALYST · DEVOPS &amp; CLOUD · SOFTWARE DEVELOPER</text>
+
+    <text x="40" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8" fill="#141410">Valentín <tspan fill="#15803d">Nolasco</tspan></text>
+
+    <text x="40" y="166" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#52524c">From real problem to product in production — Docker, GitHub Actions, AWS &amp; Cloudflare.</text>
+
+    <!-- Bottom status line -->
+    <rect x="40" y="188" width="440" height="28" rx="14" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+    <circle cx="58" cy="202" r="4" fill="#15803d"/>
+    <text x="70" y="206" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="500" fill="#15803d">Open to remote DevOps / Cloud &amp; Software roles</text>
+
+    <text x="920" y="206" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" fill="#787870">Villa Mercedes, AR · UTC-3</text>
+
+    <!-- Left emerald accent bar -->
+    <rect x="0" y="36" width="4" height="200" fill="#15803d"/>
+  </g>
+  <rect x="0.5" y="0.5" width="959" height="235" rx="16" stroke="#dfe4d8" stroke-width="1"/>
+</svg>

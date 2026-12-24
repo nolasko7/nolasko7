@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="108" viewBox="0 0 960 108" fill="none">
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="227" height="107" rx="12" fill="#fafaf7" stroke="#dfe4d8" stroke-width="1"/>
+    <rect x="16" y="16" width="22" height="3" rx="1.5" fill="#15803d"/>
+    <text x="16" y="38" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#787870">SYSTEMS ANALYST</text>
+    <text x="16" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#141410">UNViMe · 2026</text>
+    <text x="16" y="88" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" fill="#15803d">Finishing Systems Eng.</text>
+  </g>
+  <g transform="translate(244, 0)">
+    <rect x="0.5" y="0.5" width="227" height="107" rx="12" fill="#fafaf7" stroke="#dfe4d8" stroke-width="1"/>
+    <rect x="16" y="16" width="22" height="3" rx="1.5" fill="#15803d"/>
+    <text x="16" y="38" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#787870">GLOBAL NOMINEE</text>
+    <text x="16" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#141410">NASA Space Apps</text>
+    <text x="16" y="88" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" fill="#15803d">2026 · Team Citax+</text>
+  </g>
+  <g transform="translate(488, 0)">
+    <rect x="0.5" y="0.5" width="227" height="107" rx="12" fill="#fafaf7" stroke="#dfe4d8" stroke-width="1"/>
+    <rect x="16" y="16" width="22" height="3" rx="1.5" fill="#15803d"/>
+    <text x="16" y="38" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#787870">PRODUCTION INFRA</text>
+    <text x="16" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#141410">4+ Live Apps</text>
+    <text x="16" y="88" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" fill="#15803d">Docker · CI/CD · Cloudflare</text>
+  </g>
+  <g transform="translate(732, 0)">
+    <rect x="0.5" y="0.5" width="227" height="107" rx="12" fill="#fafaf7" stroke="#dfe4d8" stroke-width="1"/>
+    <rect x="16" y="16" width="22" height="3" rx="1.5" fill="#15803d"/>
+    <text x="16" y="38" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#787870">CLOUD &amp; SECURITY</text>
+    <text x="16" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#141410">AWS SAA-C03</text>
+    <text x="16" y="88" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" fill="#15803d">Prep · Google Cybersecurity</text>
+  </g>
+</svg>
