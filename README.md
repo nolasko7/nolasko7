@@ -3,7 +3,7 @@
 <p align="center">
   <b>Systems Analyst</b> (finishing Systems Engineering) from Villa Mercedes, Argentina.<br>
   I build, containerize, deploy and operate my own products in production — from the first commit to automated CI/CD pipelines.<br>
-  Currently preparing <b>AWS Certified Solutions Architect – Associate (SAA-C03)</b> · <b>Google Cybersecurity</b> certified.
+  <b>AWS Certified Solutions Architect – Associate (<a href="https://www.credly.com/badges/5278c8ea-8c9f-4cdf-b862-f00ff51fafc4/public_url">SAA-C03</a>)</b> · <b>Google Cybersecurity</b> certified.
 </p>
 
 <p align="center"><a href="https://nolasko7.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg"><img alt="Portfolio" src="./assets/btn-portfolio-dark.svg" width="200"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/valentin-nolasco-987249374/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" width="200"></picture></a>&nbsp;&nbsp;<a href="mailto:valentin.nolasco123123@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg"><img alt="Email" src="./assets/btn-email-dark.svg" width="200"></picture></a></p>
